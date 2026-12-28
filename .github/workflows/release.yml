@@ -7,7 +7,7 @@ name: release
 # 鉴权使用 npm Trusted Publishing（OIDC），无需 NPM_TOKEN：
 # 1. 先手动发布首个版本（npm publish --access public）
 # 2. 在 npmjs.com 该包页面配置 Trusted Publisher：
-#    Provider: GitHub Actions, Repository: Xidong-AI/dsh-rate-limiter,
+#    Provider: GitHub Actions, Repository: denvor/dsh-rate-limiter,
 #    Workflow: release.yml，Environment: 留空
 # 3. 仓库必须公开；Node >= 22.14 自带 npm >= 11.5.1 以支持 provenance。
 
@@ -77,7 +77,7 @@ jobs:
         run: |
           VERSION="$(node -p "require('./package.json').version")"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
-          if npm view "@xidong-ai/dsh-rate-limiter@$VERSION" version >/dev/null 2>&1; then
+          if npm view "@denvor/dsh-rate-limiter@$VERSION" version >/dev/null 2>&1; then
             echo "publish=false" >> "$GITHUB_OUTPUT"
             echo "版本 $VERSION 已存在于 npm，跳过发布"
           else
