@@ -20,7 +20,7 @@ DeepSeek Harness（`dsh`）的**主动限速**插件：在模型请求发出**�
 从 npm 安装：
 
 ```shell
-dsh plugin --profile web add @xidong-ai/dsh-rate-limiter
+dsh plugin --profile web add @denvor/dsh-rate-limiter
 ```
 
 > npm registry 的 URL 区分大小写，请使用小写包名。
@@ -28,7 +28,7 @@ dsh plugin --profile web add @xidong-ai/dsh-rate-limiter
 或直接从 GitHub 安装：
 
 ```shell
-dsh plugin --profile web add github:Xidong-AI/dsh-rate-limiter
+dsh plugin --profile web add github:denvor/dsh-rate-limiter
 ```
 
 本地开发时直接添加当前目录：
@@ -41,7 +41,7 @@ dsh plugin --profile web add .
 
 ```yaml
 - id: rate-limiter
-  name: @xidong-ai/dsh-rate-limiter
+  name: @denvor/dsh-rate-limiter
   config:
     enabled: true
     providers: {}
@@ -93,7 +93,7 @@ dsh plugin --profile web add .
 ## 卸载
 
 ```shell
-dsh plugin --profile web remove @xidong-ai/dsh-rate-limiter
+dsh plugin --profile web remove @denvor/dsh-rate-limiter
 ```
 
 ## 开发

@@ -16,7 +16,7 @@
 #       burst: 1
 - insert:
     - id: rate-limiter
-      name: "@xidong-ai/dsh-rate-limiter"
+      name: "@denvor/dsh-rate-limiter"
       config:
         enabled: true
         providers: {}

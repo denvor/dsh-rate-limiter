@@ -20,7 +20,7 @@ It complements the official `dsh-llm-retry` (exponential backoff after failure):
 Install from npm:
 
 ```shell
-dsh plugin --profile web add @xidong-ai/dsh-rate-limiter
+dsh plugin --profile web add @denvor/dsh-rate-limiter
 ```
 
 > npm registry URLs are case-sensitive; use the lowercase package name.
@@ -28,7 +28,7 @@ dsh plugin --profile web add @xidong-ai/dsh-rate-limiter
 Or install directly from GitHub:
 
 ```shell
-dsh plugin --profile web add github:Xidong-AI/dsh-rate-limiter
+dsh plugin --profile web add github:denvor/dsh-rate-limiter
 ```
 
 For local development, add the checkout directly:
@@ -41,7 +41,7 @@ After installing, `dsh --profile web --dump-config` should show the plugin entry
 
 ```yaml
 - id: rate-limiter
-  name: @xidong-ai/dsh-rate-limiter
+  name: @denvor/dsh-rate-limiter
   config:
     enabled: true
     providers: {}
@@ -94,7 +94,7 @@ plugin-row config seats. Available since 0.3.3.
 ## Uninstall
 
 ```shell
-dsh plugin --profile web remove @xidong-ai/dsh-rate-limiter
+dsh plugin --profile web remove @denvor/dsh-rate-limiter
 ```
 
 ## Development
