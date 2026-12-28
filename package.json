@@ -63,8 +63,10 @@
     "@deepseek-ai/dsh-settings": "^0.1.0-rc.8",
     "@types/node": "^22",
     "esbuild": "^0.28.2",
+    "immer": "^11.2.26",
     "typescript": "^5",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.0",
+    "zustand": "^5.1.1"
   },
   "dshWorkshop": {
     "schema": "omdsh-workshop-package/v1",
